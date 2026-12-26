@@ -31,7 +31,7 @@ const simulated = {
 };
 
 const codex = {
-  id: 'codex', label: 'Codex CLI', simulated: false, sandbox: 'native', configEnv: ['CODEX_HOME', ...NETWORK_ENV], billing: 'Uses your own Codex sign-in and its limits.',
+  id: 'codex', label: 'Codex CLI', simulated: false, sandbox: 'native', configEnv: ['CODEX_HOME', 'OPENAI_API_KEY', 'OPENAI_BASE_URL', ...NETWORK_ENV], billing: 'Uses your own Codex sign-in or OPENAI_API_KEY and its limits.',
   async detect() {
     const v = await version('codex');
     return { available: !!v, version: v, note: v ? 'Runs "codex exec" with its workspace-write sandbox.' : 'Install Codex CLI and sign in to use it.' };
@@ -57,7 +57,7 @@ const codex = {
 };
 
 const claude = {
-  id: 'claude', label: 'Claude Code', simulated: false, sandbox: 'native', configEnv: ['CLAUDE_CONFIG_DIR', ...NETWORK_ENV], billing: 'Uses your own Claude Code sign-in or API key and its limits.',
+  id: 'claude', label: 'Claude Code', simulated: false, sandbox: 'native', configEnv: ['CLAUDE_CONFIG_DIR', 'ANTHROPIC_API_KEY', 'ANTHROPIC_BASE_URL', ...NETWORK_ENV], billing: 'Uses your own Claude Code sign-in or ANTHROPIC_API_KEY and its limits.',
   async detect() {
     const v = await version('claude');
     return { available: !!v, version: v, note: v ? 'Runs "claude -p" and accepts file edits only; other tools follow your own permission settings.' : 'Install Claude Code and sign in to use it.' };
