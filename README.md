@@ -126,3 +126,7 @@ that reproduce their output format, not in live sessions. Windows is not support
 
 Licensed under [Apache 2.0](LICENSE). The typeface is Atkinson Hyperlegible Next, under the
 [SIL Open Font License](web/fonts/OFL.txt).
+
+---
+
+Author: [Aarav Shah](https://github.com/aarav-shah2010) (`aarav-shah2010`)
