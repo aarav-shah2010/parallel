@@ -1,0 +1,6 @@
+body { margin: 0; padding: 32px 0; background: #3b3f46; font: 15px/1.7 ui-monospace, Menlo, Consolas, monospace; }
+main { width: 340px; margin: auto; background: #fffef9; color: #222; padding: 28px 22px 34px; text-align: center;
+  clip-path: polygon(0 0, 100% 0, 100% 98%, 95% 100%, 90% 98%, 85% 100%, 80% 98%, 75% 100%, 70% 98%, 65% 100%, 60% 98%, 55% 100%, 50% 98%, 45% 100%, 40% 98%, 35% 100%, 30% 98%, 25% 100%, 20% 98%, 15% 100%, 10% 98%, 5% 100%, 0 98%); }
+h1 { font-size: 20px; margin: 0; } p { font-size: 12px; }
+pre { margin: 18px 0; padding-top: 18px; border-top: 2px dashed #bbb; font: 13.5px/1.9 ui-monospace, Menlo, Consolas, monospace; text-align: left; }
+#bar { height: 54px; background: repeating-linear-gradient(90deg, #222 0 2px, transparent 2px 5px, #222 5px 6px, transparent 6px 11px); }

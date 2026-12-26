@@ -1,0 +1,66 @@
+{
+ "machine": "Apple M5, 10 cores, darwin, Node v25.8.1",
+ "turns": 4,
+ "rows": [
+  {
+   "files": 50,
+   "universes": 1,
+   "firstTurnMs": 164.83395799999997,
+   "totalMs": 640.8417919999999,
+   "perTurnMs": 145.5,
+   "events": 32,
+   "readLogMs": 0.18795799999998053,
+   "diskMbPerUniverse": 0.2109375
+  },
+  {
+   "files": 50,
+   "universes": 4,
+   "firstTurnMs": 153.62566700000002,
+   "totalMs": 1070.6591669999998,
+   "perTurnMs": 224.25,
+   "events": 125,
+   "readLogMs": 0.22554100000002109,
+   "diskMbPerUniverse": 0.2109375
+  },
+  {
+   "files": 50,
+   "universes": 8,
+   "firstTurnMs": 181.31579199999987,
+   "totalMs": 3353.681167,
+   "perTurnMs": 578.03125,
+   "events": 249,
+   "readLogMs": 0.845749999999498,
+   "diskMbPerUniverse": 0.2109375
+  },
+  {
+   "files": 2000,
+   "universes": 1,
+   "firstTurnMs": 615.8776660000003,
+   "totalMs": 1463.608666,
+   "perTurnMs": 348.75,
+   "events": 32,
+   "readLogMs": 0.14379099999950995,
+   "diskMbPerUniverse": 7.828125
+  },
+  {
+   "files": 2000,
+   "universes": 4,
+   "firstTurnMs": 656.0429589999994,
+   "totalMs": 2862.136125,
+   "perTurnMs": 571.375,
+   "events": 125,
+   "readLogMs": 0.2422500000011496,
+   "diskMbPerUniverse": 7.828125
+  },
+  {
+   "files": 2000,
+   "universes": 8,
+   "firstTurnMs": 562.7330829999992,
+   "totalMs": 7032.059707999999,
+   "perTurnMs": 1145.4375,
+   "events": 249,
+   "readLogMs": 0.5210829999996349,
+   "diskMbPerUniverse": 7.828125
+  }
+ ]
+}

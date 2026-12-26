@@ -1,0 +1,10 @@
+{
+  "checks": [
+    { "name": "build", "kind": "build", "cmd": "node scripts/build.js" },
+    { "name": "tests", "kind": "test", "cmd": "node --test --test-reporter=tap \"test/*.test.js\"" }
+  ],
+  "crossTest": { "glob": "test/**/*.test.js", "cmd": "node --test --test-reporter=tap {files}" },
+  "preview": { "cmd": "node server.js", "ready": "/" },
+  "zones": { "logic": ["src/**", "server.js"], "interface": ["public/**"], "tests": ["test/**"] },
+  "limits": { "turnSeconds": 120, "checkSeconds": 60, "cpuSeconds": 60, "memoryMb": 1024 }
+}

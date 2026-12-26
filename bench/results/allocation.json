@@ -1,0 +1,657 @@
+{
+ "settings": {
+  "universes": 8,
+  "maxTurns": 6,
+  "cases": 4000
+ },
+ "worlds": [
+  {
+   "id": "steady",
+   "name": "Early progress predicts success",
+   "heldOut": false,
+   "budget": 12,
+   "solved": {
+    "sequential": 0.70275,
+    "even": 0.0005,
+    "halving": 0.00075,
+    "wide": 0.3985,
+    "adaptive": 0.81625,
+    "stop": 0.81575
+   },
+   "spent": {
+    "sequential": 12,
+    "even": 12,
+    "halving": 12,
+    "wide": 12,
+    "adaptive": 12,
+    "stop": 12
+   },
+   "firstSolution": {
+    "sequential": 7.98925,
+    "even": 11.999,
+    "halving": 11.998,
+    "wide": 11.672,
+    "adaptive": 8.18525,
+    "stop": 8.22525
+   },
+   "adaptiveVsEven": {
+    "diff": 0.81575,
+    "low": 0.8037354263173846,
+    "high": 0.8277645736826154,
+    "verdict": "better"
+   },
+   "adaptiveVsWide": {
+    "diff": 0.41775,
+    "low": 0.3991368370776217,
+    "high": 0.4363631629223783,
+    "verdict": "better"
+   },
+   "adaptiveVsSequential": {
+    "diff": 0.1135,
+    "low": 0.10249438838137541,
+    "high": 0.1245056116186246,
+    "verdict": "better"
+   },
+   "stopVsAdaptive": {
+    "diff": -0.0005,
+    "low": -0.005912204717118471,
+    "high": 0.00491220471711847,
+    "verdict": "no clear difference"
+   }
+  },
+  {
+   "id": "steady",
+   "name": "Early progress predicts success",
+   "heldOut": false,
+   "budget": 24,
+   "solved": {
+    "sequential": 0.902,
+    "even": 0.72325,
+    "halving": 0.99025,
+    "wide": 0.9795,
+    "adaptive": 0.98425,
+    "stop": 0.9845
+   },
+   "spent": {
+    "sequential": 24,
+    "even": 24,
+    "halving": 18.79325,
+    "wide": 24,
+    "adaptive": 24,
+    "stop": 22.52725
+   },
+   "firstSolution": {
+    "sequential": 10.551,
+    "even": 20.8435,
+    "halving": 14.43575,
+    "wide": 13.851,
+    "adaptive": 12.47225,
+    "stop": 12.48675
+   },
+   "adaptiveVsEven": {
+    "diff": 0.261,
+    "low": 0.24728423565381763,
+    "high": 0.2747157643461824,
+    "verdict": "better"
+   },
+   "adaptiveVsWide": {
+    "diff": 0.00475,
+    "low": 0.0008022372190061942,
+    "high": 0.008697762780993806,
+    "verdict": "better"
+   },
+   "adaptiveVsSequential": {
+    "diff": 0.08225,
+    "low": 0.07359571008256621,
+    "high": 0.0909042899174338,
+    "verdict": "better"
+   },
+   "stopVsAdaptive": {
+    "diff": 0.00025,
+    "low": -0.0016477460248937028,
+    "high": 0.002147746024893703,
+    "verdict": "no clear difference"
+   }
+  },
+  {
+   "id": "late",
+   "name": "Slow starters win",
+   "heldOut": false,
+   "budget": 12,
+   "solved": {
+    "sequential": 0.4315,
+    "even": 0,
+    "halving": 0,
+    "wide": 0,
+    "adaptive": 0.09875,
+    "stop": 0.07
+   },
+   "spent": {
+    "sequential": 12,
+    "even": 12,
+    "halving": 12,
+    "wide": 12,
+    "adaptive": 12,
+    "stop": 12
+   },
+   "firstSolution": {
+    "sequential": 10.082,
+    "even": 12,
+    "halving": 12,
+    "wide": 12,
+    "adaptive": 11.87375,
+    "stop": 11.88625
+   },
+   "adaptiveVsEven": {
+    "diff": 0.09875,
+    "low": 0.08950477964702798,
+    "high": 0.10799522035297203,
+    "verdict": "better"
+   },
+   "adaptiveVsWide": {
+    "diff": 0.09875,
+    "low": 0.08950477964702798,
+    "high": 0.10799522035297203,
+    "verdict": "better"
+   },
+   "adaptiveVsSequential": {
+    "diff": -0.33275,
+    "low": -0.34743455484429103,
+    "high": -0.31806544515570895,
+    "verdict": "worse"
+   },
+   "stopVsAdaptive": {
+    "diff": -0.02875,
+    "low": -0.036706938442328356,
+    "high": -0.020793061557671647,
+    "verdict": "worse"
+   }
+  },
+  {
+   "id": "late",
+   "name": "Slow starters win",
+   "heldOut": false,
+   "budget": 24,
+   "solved": {
+    "sequential": 0.6765,
+    "even": 0.001,
+    "halving": 0.00325,
+    "wide": 0.01325,
+    "adaptive": 0.01975,
+    "stop": 0.0085
+   },
+   "spent": {
+    "sequential": 24,
+    "even": 24,
+    "halving": 21.997,
+    "wide": 24,
+    "adaptive": 24,
+    "stop": 24
+   },
+   "firstSolution": {
+    "sequential": 15.8245,
+    "even": 23.997,
+    "halving": 23.98025,
+    "wide": 23.956,
+    "adaptive": 23.9325,
+    "stop": 23.951
+   },
+   "adaptiveVsEven": {
+    "diff": 0.01875,
+    "low": 0.014433721582775214,
+    "high": 0.023066278417224785,
+    "verdict": "better"
+   },
+   "adaptiveVsWide": {
+    "diff": 0.0065,
+    "low": 0.0012721110283401126,
+    "high": 0.011727888971659887,
+    "verdict": "better"
+   },
+   "adaptiveVsSequential": {
+    "diff": -0.65675,
+    "low": -0.6714966210290697,
+    "high": -0.6420033789709302,
+    "verdict": "worse"
+   },
+   "stopVsAdaptive": {
+    "diff": -0.01125,
+    "low": -0.015646197149241627,
+    "high": -0.006853802850758374,
+    "verdict": "worse"
+   }
+  },
+  {
+   "id": "luck",
+   "name": "Success is luck, scores mean nothing",
+   "heldOut": false,
+   "budget": 12,
+   "solved": {
+    "sequential": 0.59625,
+    "even": 0.588,
+    "halving": 0.58825,
+    "wide": 0.5885,
+    "adaptive": 0.59225,
+    "stop": 0.583
+   },
+   "spent": {
+    "sequential": 12,
+    "even": 12,
+    "halving": 12,
+    "wide": 12,
+    "adaptive": 12,
+    "stop": 12
+   },
+   "firstSolution": {
+    "sequential": 8.186,
+    "even": 8.33175,
+    "halving": 8.33475,
+    "wide": 8.321,
+    "adaptive": 8.296,
+    "stop": 8.30775
+   },
+   "adaptiveVsEven": {
+    "diff": 0.00425,
+    "low": -0.012431083681073707,
+    "high": 0.020931083681073707,
+    "verdict": "no clear difference"
+   },
+   "adaptiveVsWide": {
+    "diff": 0.00375,
+    "low": -0.014445724618024826,
+    "high": 0.021945724618024826,
+    "verdict": "no clear difference"
+   },
+   "adaptiveVsSequential": {
+    "diff": -0.004,
+    "low": -0.01836908603913248,
+    "high": 0.01036908603913248,
+    "verdict": "no clear difference"
+   },
+   "stopVsAdaptive": {
+    "diff": -0.00925,
+    "low": -0.016691836183026474,
+    "high": -0.001808163816973526,
+    "verdict": "worse"
+   }
+  },
+  {
+   "id": "luck",
+   "name": "Success is luck, scores mean nothing",
+   "heldOut": false,
+   "budget": 24,
+   "solved": {
+    "sequential": 0.82475,
+    "even": 0.83325,
+    "halving": 0.80425,
+    "wide": 0.8405,
+    "adaptive": 0.836,
+    "stop": 0.83725
+   },
+   "spent": {
+    "sequential": 23.99975,
+    "even": 23.99975,
+    "halving": 20.79825,
+    "wide": 23.99975,
+    "adaptive": 23.99975,
+    "stop": 23.30475
+   },
+   "firstSolution": {
+    "sequential": 11.70175,
+    "even": 11.435,
+    "halving": 11.43425,
+    "wide": 11.38025,
+    "adaptive": 11.43175,
+    "stop": 11.409
+   },
+   "adaptiveVsEven": {
+    "diff": 0.00275,
+    "low": -0.007207612011672359,
+    "high": 0.012707612011672358,
+    "verdict": "no clear difference"
+   },
+   "adaptiveVsWide": {
+    "diff": -0.0045,
+    "low": -0.014000429037680152,
+    "high": 0.005000429037680152,
+    "verdict": "no clear difference"
+   },
+   "adaptiveVsSequential": {
+    "diff": 0.01125,
+    "low": -0.0014757985751382603,
+    "high": 0.02397579857513826,
+    "verdict": "no clear difference"
+   },
+   "stopVsAdaptive": {
+    "diff": 0.00125,
+    "low": -0.00299334766134024,
+    "high": 0.00549334766134024,
+    "verdict": "no clear difference"
+   }
+  },
+  {
+   "id": "easy",
+   "name": "Most attempts succeed anyway",
+   "heldOut": false,
+   "budget": 12,
+   "solved": {
+    "sequential": 1,
+    "even": 0.94925,
+    "halving": 0.99725,
+    "wide": 0.994,
+    "adaptive": 1,
+    "stop": 1
+   },
+   "spent": {
+    "sequential": 12,
+    "even": 12,
+    "halving": 12,
+    "wide": 12,
+    "adaptive": 12,
+    "stop": 12
+   },
+   "firstSolution": {
+    "sequential": 2.54475,
+    "even": 9.8095,
+    "halving": 9.00825,
+    "wide": 9.51975,
+    "adaptive": 4.555,
+    "stop": 4.5555
+   },
+   "adaptiveVsEven": {
+    "diff": 0.05075,
+    "low": 0.043948034859321965,
+    "high": 0.05755196514067804,
+    "verdict": "better"
+   },
+   "adaptiveVsWide": {
+    "diff": 0.006,
+    "low": 0.0036067123866947823,
+    "high": 0.008393287613305218,
+    "verdict": "better"
+   },
+   "adaptiveVsSequential": {
+    "diff": 0,
+    "low": 0,
+    "high": 0,
+    "verdict": "no clear difference"
+   },
+   "stopVsAdaptive": {
+    "diff": 0,
+    "low": 0,
+    "high": 0,
+    "verdict": "no clear difference"
+   }
+  },
+  {
+   "id": "easy",
+   "name": "Most attempts succeed anyway",
+   "heldOut": false,
+   "budget": 24,
+   "solved": {
+    "sequential": 1,
+    "even": 1,
+    "halving": 1,
+    "wide": 1,
+    "adaptive": 1,
+    "stop": 1
+   },
+   "spent": {
+    "sequential": 20.40625,
+    "even": 20.40625,
+    "halving": 12.488,
+    "wide": 20.40625,
+    "adaptive": 20.40625,
+    "stop": 20.40625
+   },
+   "firstSolution": {
+    "sequential": 2.54525,
+    "even": 9.93425,
+    "halving": 9.017,
+    "wide": 9.531,
+    "adaptive": 8.40925,
+    "stop": 8.4315
+   },
+   "adaptiveVsEven": {
+    "diff": 0,
+    "low": 0,
+    "high": 0,
+    "verdict": "no clear difference"
+   },
+   "adaptiveVsWide": {
+    "diff": 0,
+    "low": 0,
+    "high": 0,
+    "verdict": "no clear difference"
+   },
+   "adaptiveVsSequential": {
+    "diff": 0,
+    "low": 0,
+    "high": 0,
+    "verdict": "no clear difference"
+   },
+   "stopVsAdaptive": {
+    "diff": 0,
+    "low": 0,
+    "high": 0,
+    "verdict": "no clear difference"
+   }
+  },
+  {
+   "id": "plateau",
+   "name": "Held out: progress stalls, some break through",
+   "heldOut": true,
+   "budget": 12,
+   "solved": {
+    "sequential": 0.5935,
+    "even": 0.25475,
+    "halving": 0.25775,
+    "wide": 0.2605,
+    "adaptive": 0.53725,
+    "stop": 0.5355
+   },
+   "spent": {
+    "sequential": 12,
+    "even": 12,
+    "halving": 12,
+    "wide": 12,
+    "adaptive": 12,
+    "stop": 12
+   },
+   "firstSolution": {
+    "sequential": 8.65425,
+    "even": 11.60525,
+    "halving": 11.603,
+    "wide": 11.60425,
+    "adaptive": 9.693,
+    "stop": 9.6745
+   },
+   "adaptiveVsEven": {
+    "diff": 0.2825,
+    "low": 0.2661838461180335,
+    "high": 0.2988161538819665,
+    "verdict": "better"
+   },
+   "adaptiveVsWide": {
+    "diff": 0.27675,
+    "low": 0.2581904600333141,
+    "high": 0.2953095399666859,
+    "verdict": "better"
+   },
+   "adaptiveVsSequential": {
+    "diff": -0.05625,
+    "low": -0.07106667757545511,
+    "high": -0.0414333224245449,
+    "verdict": "worse"
+   },
+   "stopVsAdaptive": {
+    "diff": -0.00175,
+    "low": -0.010691496450539281,
+    "high": 0.007191496450539282,
+    "verdict": "no clear difference"
+   }
+  },
+  {
+   "id": "plateau",
+   "name": "Held out: progress stalls, some break through",
+   "heldOut": true,
+   "budget": 24,
+   "solved": {
+    "sequential": 0.83025,
+    "even": 0.6995,
+    "halving": 0.71175,
+    "wide": 0.722,
+    "adaptive": 0.769,
+    "stop": 0.7695
+   },
+   "spent": {
+    "sequential": 24,
+    "even": 24,
+    "halving": 20.962,
+    "wide": 24,
+    "adaptive": 24,
+    "stop": 23.87525
+   },
+   "firstSolution": {
+    "sequential": 12.23,
+    "even": 17.774,
+    "halving": 17.4935,
+    "wide": 17.553,
+    "adaptive": 16.691,
+    "stop": 16.7425
+   },
+   "adaptiveVsEven": {
+    "diff": 0.0695,
+    "low": 0.05437590571637371,
+    "high": 0.0846240942836263,
+    "verdict": "better"
+   },
+   "adaptiveVsWide": {
+    "diff": 0.047,
+    "low": 0.03355252155978683,
+    "high": 0.06044747844021317,
+    "verdict": "better"
+   },
+   "adaptiveVsSequential": {
+    "diff": -0.06125,
+    "low": -0.07553577962083304,
+    "high": -0.046964220379166956,
+    "verdict": "worse"
+   },
+   "stopVsAdaptive": {
+    "diff": 0.0005,
+    "low": -0.008535140281147036,
+    "high": 0.009535140281147037,
+    "verdict": "no clear difference"
+   }
+  },
+  {
+   "id": "mixed",
+   "name": "Held out: half steady, half pure luck",
+   "heldOut": true,
+   "budget": 12,
+   "solved": {
+    "sequential": 0.65125,
+    "even": 0.2915,
+    "halving": 0.3495,
+    "wide": 0.344,
+    "adaptive": 0.6825,
+    "stop": 0.6835
+   },
+   "spent": {
+    "sequential": 12,
+    "even": 12,
+    "halving": 12,
+    "wide": 12,
+    "adaptive": 12,
+    "stop": 12
+   },
+   "firstSolution": {
+    "sequential": 8.42625,
+    "even": 10.275,
+    "halving": 10.1495,
+    "wide": 10.2145,
+    "adaptive": 9.00875,
+    "stop": 9.0165
+   },
+   "adaptiveVsEven": {
+    "diff": 0.391,
+    "low": 0.3731537990709506,
+    "high": 0.40884620092904944,
+    "verdict": "better"
+   },
+   "adaptiveVsWide": {
+    "diff": 0.3385,
+    "low": 0.3199337777913757,
+    "high": 0.35706622220862433,
+    "verdict": "better"
+   },
+   "adaptiveVsSequential": {
+    "diff": 0.03125,
+    "low": 0.018294213286141208,
+    "high": 0.04420578671385879,
+    "verdict": "better"
+   },
+   "stopVsAdaptive": {
+    "diff": 0.001,
+    "low": -0.008088093287373206,
+    "high": 0.010088093287373204,
+    "verdict": "no clear difference"
+   }
+  },
+  {
+   "id": "mixed",
+   "name": "Held out: half steady, half pure luck",
+   "heldOut": true,
+   "budget": 24,
+   "solved": {
+    "sequential": 0.86875,
+    "even": 0.5595,
+    "halving": 0.794,
+    "wide": 0.87325,
+    "adaptive": 0.92425,
+    "stop": 0.9235
+   },
+   "spent": {
+    "sequential": 24,
+    "even": 24,
+    "halving": 20.5395,
+    "wide": 24,
+    "adaptive": 24,
+    "stop": 23.358
+   },
+   "firstSolution": {
+    "sequential": 11.37675,
+    "even": 17.077,
+    "halving": 14.665,
+    "wide": 14.57525,
+    "adaptive": 13.648,
+    "stop": 13.58625
+   },
+   "adaptiveVsEven": {
+    "diff": 0.36475,
+    "low": 0.349326050344513,
+    "high": 0.38017394965548706,
+    "verdict": "better"
+   },
+   "adaptiveVsWide": {
+    "diff": 0.051,
+    "low": 0.041303495495798134,
+    "high": 0.06069650450420186,
+    "verdict": "better"
+   },
+   "adaptiveVsSequential": {
+    "diff": 0.0555,
+    "low": 0.04522542322526158,
+    "high": 0.06577457677473843,
+    "verdict": "better"
+   },
+   "stopVsAdaptive": {
+    "diff": -0.00075,
+    "low": -0.006358258176564411,
+    "high": 0.004858258176564411,
+    "verdict": "no clear difference"
+   }
+  }
+ ]
+}

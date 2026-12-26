@@ -1,0 +1,170 @@
+{
+ "settings": {
+  "attempts": 6,
+  "inputs": 600,
+  "cases": 1000,
+  "seed": 2026
+ },
+ "regimes": [
+  {
+   "id": "one-independent",
+   "name": "1 test each, independent mistakes",
+   "tests": 1,
+   "right": 0.4,
+   "shared": 0,
+   "rates": {
+    "Six attempts, random pick": 0.421,
+    "Majority vote on the tests": 0.542,
+    "Majority vote on the search": 0.58,
+    "Tests only, 1 answer": 0.686,
+    "Tests and search, 1 answer": 0.789,
+    "Tests only, 3 answers": 0.739,
+    "Tests and search, 3 answers": 0.928,
+    "Any attempt was right": 0.948
+   },
+   "pairsSeen": {
+    "differ": 11346,
+    "byTests": 0.8984664198836594,
+    "byTestsAndSearch": 0.9983254010223868
+   },
+   "oneAnswer": {
+    "diff": 0.103,
+    "low": 0.0760979022081922,
+    "high": 0.12990209779180778,
+    "verdict": "better"
+   },
+   "threeAnswers": {
+    "diff": 0.189,
+    "low": 0.16395498839289563,
+    "high": 0.21404501160710437,
+    "verdict": "better"
+   },
+   "threeVsVote": {
+    "diff": 0.386,
+    "low": 0.3551959326321993,
+    "high": 0.41680406736780073,
+    "verdict": "better"
+   }
+  },
+  {
+   "id": "one-trap",
+   "name": "1 test each, popular misreading",
+   "tests": 1,
+   "right": 0.25,
+   "shared": 0.9,
+   "rates": {
+    "Six attempts, random pick": 0.27,
+    "Majority vote on the tests": 0.143,
+    "Majority vote on the search": 0.13,
+    "Tests only, 1 answer": 0.564,
+    "Tests and search, 1 answer": 0.787,
+    "Tests only, 3 answers": 0.602,
+    "Tests and search, 3 answers": 0.831,
+    "Any attempt was right": 0.843
+   },
+   "pairsSeen": {
+    "differ": 6810,
+    "byTests": 0.8803230543318649,
+    "byTestsAndSearch": 0.9936857562408223
+   },
+   "oneAnswer": {
+    "diff": 0.223,
+    "low": 0.19547117377002773,
+    "high": 0.2505288262299723,
+    "verdict": "better"
+   },
+   "threeAnswers": {
+    "diff": 0.229,
+    "low": 0.20251757838867468,
+    "high": 0.25548242161132534,
+    "verdict": "better"
+   },
+   "threeVsVote": {
+    "diff": 0.688,
+    "low": 0.6588851912319521,
+    "high": 0.7171148087680478,
+    "verdict": "better"
+   }
+  },
+  {
+   "id": "four-independent",
+   "name": "4 tests each, independent mistakes",
+   "tests": 4,
+   "right": 0.4,
+   "shared": 0,
+   "rates": {
+    "Six attempts, random pick": 0.392,
+    "Majority vote on the tests": 0.583,
+    "Majority vote on the search": 0.592,
+    "Tests only, 1 answer": 0.758,
+    "Tests and search, 1 answer": 0.842,
+    "Tests only, 3 answers": 0.857,
+    "Tests and search, 3 answers": 0.938,
+    "Any attempt was right": 0.947
+   },
+   "pairsSeen": {
+    "differ": 11168,
+    "byTests": 0.9575573065902578,
+    "byTestsAndSearch": 0.9967765042979942
+   },
+   "oneAnswer": {
+    "diff": 0.084,
+    "low": 0.06354225646851519,
+    "high": 0.10445774353148482,
+    "verdict": "better"
+   },
+   "threeAnswers": {
+    "diff": 0.081,
+    "low": 0.06364110422866708,
+    "high": 0.09835889577133293,
+    "verdict": "better"
+   },
+   "threeVsVote": {
+    "diff": 0.355,
+    "low": 0.32521219108427085,
+    "high": 0.3847878089157291,
+    "verdict": "better"
+   }
+  },
+  {
+   "id": "four-trap",
+   "name": "4 tests each, popular misreading",
+   "tests": 4,
+   "right": 0.25,
+   "shared": 0.9,
+   "rates": {
+    "Six attempts, random pick": 0.234,
+    "Majority vote on the tests": 0.125,
+    "Majority vote on the search": 0.116,
+    "Tests only, 1 answer": 0.674,
+    "Tests and search, 1 answer": 0.773,
+    "Tests only, 3 answers": 0.726,
+    "Tests and search, 3 answers": 0.815,
+    "Any attempt was right": 0.818
+   },
+   "pairsSeen": {
+    "differ": 6836,
+    "byTests": 0.9353423054417788,
+    "byTestsAndSearch": 0.9992685781158572
+   },
+   "oneAnswer": {
+    "diff": 0.099,
+    "low": 0.07814657633864414,
+    "high": 0.11985342366135587,
+    "verdict": "better"
+   },
+   "threeAnswers": {
+    "diff": 0.089,
+    "low": 0.07135139987421094,
+    "high": 0.10664860012578906,
+    "verdict": "better"
+   },
+   "threeVsVote": {
+    "diff": 0.69,
+    "low": 0.661334371801755,
+    "high": 0.7186656281982449,
+    "verdict": "better"
+   }
+  }
+ ]
+}

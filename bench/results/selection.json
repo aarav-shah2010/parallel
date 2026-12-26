@@ -1,0 +1,145 @@
+{
+ "settings": {
+  "attempts": 6,
+  "testsPerAttempt": 4,
+  "cases": 3000
+ },
+ "regimes": [
+  {
+   "id": "independent",
+   "name": "Mistakes are independent",
+   "right": 0.4,
+   "shared": 0,
+   "rates": {
+    "One attempt": 0.3983333333333333,
+    "Six attempts, random pick": 0.416,
+    "Six attempts, majority vote": 0.5783333333333334,
+    "Cross-examination": 0.6613333333333333,
+    "Cross-examination, 1 answer": 0.7696666666666667,
+    "Cross-examination, 3 answers": 0.848,
+    "Any attempt was right": 0.9553333333333334
+   },
+   "questionsAsked": 2.7676666666666665,
+   "examVsRandom": {
+    "diff": 0.24533333333333332,
+    "low": 0.224269693742094,
+    "high": 0.26639697292457265,
+    "verdict": "better"
+   },
+   "examVsVote": {
+    "diff": 0.083,
+    "low": 0.06618592371189477,
+    "high": 0.09981407628810524,
+    "verdict": "better"
+   },
+   "oneAnswerVsVote": {
+    "diff": 0.19133333333333333,
+    "low": 0.17472562227468924,
+    "high": 0.20794104439197741,
+    "verdict": "better"
+   }
+  },
+  {
+   "id": "hard",
+   "name": "Mostly wrong, independent",
+   "right": 0.2,
+   "shared": 0,
+   "rates": {
+    "One attempt": 0.19166666666666668,
+    "Six attempts, random pick": 0.20233333333333334,
+    "Six attempts, majority vote": 0.20266666666666666,
+    "Cross-examination": 0.32866666666666666,
+    "Cross-examination, 1 answer": 0.4236666666666667,
+    "Cross-examination, 3 answers": 0.5626666666666666,
+    "Any attempt was right": 0.739
+   },
+   "questionsAsked": 2.888333333333333,
+   "examVsRandom": {
+    "diff": 0.12633333333333333,
+    "low": 0.10718364777900574,
+    "high": 0.1454830188876609,
+    "verdict": "better"
+   },
+   "examVsVote": {
+    "diff": 0.126,
+    "low": 0.11034217456846437,
+    "high": 0.14165782543153563,
+    "verdict": "better"
+   },
+   "oneAnswerVsVote": {
+    "diff": 0.221,
+    "low": 0.2043114954960674,
+    "high": 0.2376885045039326,
+    "verdict": "better"
+   }
+  },
+  {
+   "id": "shared",
+   "name": "Most wrong attempts share one mistake",
+   "right": 0.4,
+   "shared": 0.8,
+   "rates": {
+    "One attempt": 0.4046666666666667,
+    "Six attempts, random pick": 0.38566666666666666,
+    "Six attempts, majority vote": 0.387,
+    "Cross-examination": 0.4543333333333333,
+    "Cross-examination, 1 answer": 0.83,
+    "Cross-examination, 3 answers": 0.8766666666666667,
+    "Any attempt was right": 0.9516666666666667
+   },
+   "questionsAsked": 2.191666666666667,
+   "examVsRandom": {
+    "diff": 0.06866666666666667,
+    "low": 0.047598771957031424,
+    "high": 0.08973456137630191,
+    "verdict": "better"
+   },
+   "examVsVote": {
+    "diff": 0.06733333333333333,
+    "low": 0.05181204358929083,
+    "high": 0.08285462307737583,
+    "verdict": "better"
+   },
+   "oneAnswerVsVote": {
+    "diff": 0.443,
+    "low": 0.4238599758365416,
+    "high": 0.4621400241634584,
+    "verdict": "better"
+   }
+  },
+  {
+   "id": "trap",
+   "name": "A popular misreading outnumbers the right answer",
+   "right": 0.25,
+   "shared": 0.9,
+   "rates": {
+    "One attempt": 0.261,
+    "Six attempts, random pick": 0.241,
+    "Six attempts, majority vote": 0.12933333333333333,
+    "Cross-examination": 0.16533333333333333,
+    "Cross-examination, 1 answer": 0.6826666666666666,
+    "Cross-examination, 3 answers": 0.7316666666666667,
+    "Any attempt was right": 0.8173333333333334
+   },
+   "questionsAsked": 1.8576666666666666,
+   "examVsRandom": {
+    "diff": -0.07566666666666666,
+    "low": -0.0936282682961514,
+    "high": -0.057705065037181924,
+    "verdict": "worse"
+   },
+   "examVsVote": {
+    "diff": 0.036,
+    "low": 0.023705662282533523,
+    "high": 0.04829433771746647,
+    "verdict": "better"
+   },
+   "oneAnswerVsVote": {
+    "diff": 0.5533333333333333,
+    "low": 0.534562455337333,
+    "high": 0.5721042113293336,
+    "verdict": "better"
+   }
+  }
+ ]
+}

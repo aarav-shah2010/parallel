@@ -1,0 +1,192 @@
+{
+ "node": "v25.8.1",
+ "seconds": 1.016,
+ "results": [
+  {
+   "job": "Does this path match this pattern?",
+   "solutions": [
+    "minimatch 10.2.2",
+    "picomatch 4.0.3",
+    "Node path.matchesGlob"
+   ],
+   "missing": [],
+   "tried": 3013,
+   "agreed": 2724,
+   "questions": [
+    {
+     "minor": false,
+     "seen": 52,
+     "input": {
+      "file": "''",
+      "pattern": "''"
+     },
+     "answers": [
+      {
+       "by": [
+        "minimatch 10.2.2",
+        "Node path.matchesGlob"
+       ],
+       "says": "true"
+      },
+      {
+       "by": [
+        "picomatch 4.0.3"
+       ],
+       "says": "refuses"
+      }
+     ]
+    },
+    {
+     "minor": false,
+     "seen": 145,
+     "input": {
+      "file": "'mdmd'",
+      "pattern": "'!'"
+     },
+     "answers": [
+      {
+       "by": [
+        "minimatch 10.2.2",
+        "picomatch 4.0.3"
+       ],
+       "says": "true"
+      },
+      {
+       "by": [
+        "Node path.matchesGlob"
+       ],
+       "says": "false"
+      }
+     ]
+    },
+    {
+     "minor": true,
+     "seen": 73,
+     "input": {
+      "file": "'README'",
+      "pattern": "'!('"
+     },
+     "answers": [
+      {
+       "by": [
+        "picomatch 4.0.3",
+        "Node path.matchesGlob"
+       ],
+       "says": "false"
+      },
+      {
+       "by": [
+        "minimatch 10.2.2"
+       ],
+       "says": "true"
+      }
+     ]
+    },
+    {
+     "minor": true,
+     "seen": 19,
+     "input": {
+      "file": "''",
+      "pattern": "'!(L)'"
+     },
+     "answers": [
+      {
+       "by": [
+        "minimatch 10.2.2",
+        "Node path.matchesGlob"
+       ],
+       "says": "true"
+      },
+      {
+       "by": [
+        "picomatch 4.0.3"
+       ],
+       "says": "false"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "job": "Read a query string",
+   "solutions": [
+    "qs 6.14.1",
+    "Node querystring"
+   ],
+   "missing": [],
+   "tried": 3012,
+   "agreed": 2052,
+   "questions": [
+    {
+     "minor": false,
+     "seen": 960,
+     "input": {
+      "text": "'='"
+     },
+     "answers": [
+      {
+       "by": [
+        "qs 6.14.1"
+       ],
+       "says": "{}"
+      },
+      {
+       "by": [
+        "Node querystring"
+       ],
+       "says": "{ \"\": '' }"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "job": "Are these two values equal?",
+   "solutions": [
+    "fast-deep-equal 3.1.3",
+    "Node util.isDeepStrictEqual"
+   ],
+   "missing": [],
+   "tried": 3012,
+   "agreed": 3012,
+   "questions": []
+  },
+  {
+   "job": "Read a settings file (YAML)",
+   "skipped": "fewer than two of these packages are on this computer"
+  },
+  {
+   "job": "Remove terminal colors",
+   "solutions": [
+    "strip-ansi 7.1.2",
+    "Node util.stripVTControlCharacters"
+   ],
+   "missing": [],
+   "tried": 3011,
+   "agreed": 3008,
+   "questions": [
+    {
+     "minor": false,
+     "seen": 3,
+     "input": {
+      "text": "'\\u001b2:m'"
+     },
+     "answers": [
+      {
+       "by": [
+        "strip-ansi 7.1.2"
+       ],
+       "says": "''"
+      },
+      {
+       "by": [
+        "Node util.stripVTControlCharacters"
+       ],
+       "says": "':m'"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
