@@ -1,5 +1,8 @@
 # PARALLEL
 
+> **Live Demo:** [aarav-parallel.vercel.app](https://aarav-parallel.vercel.app) — Interactive demo + OpenAI/Claude BYOK playground
+
+
 **Explore every promising possibility before choosing one.**
 
 PARALLEL gives one goal to several coding agents, each in its own copy of your project. Then it invents
